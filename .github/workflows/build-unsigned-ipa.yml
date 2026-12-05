@@ -36,6 +36,7 @@ jobs:
           name: VoidLink unsigned IPA
           body: Unsigned build of Integration branch. Re-sign with AltServer/AltStore before installing.
           prerelease: true
-          files: src/build/VoidLink-unsigned.ipa
+          fail_on_unmatched_files: true
+          files: src/VoidLink-unsigned.ipa
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
